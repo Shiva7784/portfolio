@@ -3,6 +3,9 @@ import proj1 from '../assets/proj1.png';
 import proj2 from '../assets/proj2.png';
 import proj3 from '../assets/proj3.png';
 import proj4 from '../assets/proj4.png';
+import projAI from '../assets/projAI.png';
+import projFarm from '../assets/projFarm.png';
+import Namma_trip from '../assets/Namma_trip.png';
 
 function Projects() {
     const projects = [
@@ -15,14 +18,14 @@ function Projects() {
         },
         {
             id:2,
-            image: proj2,
+            image: projFarm,
             title: 'Farm-connect',
             desc: 'Modern e-commerce solution for farming',
             tech: ['Next.js','Elastic search','MongoDB','Razorpay']
         },
         {
             id:3,
-            image: proj3,
+            image: projAI,
             title: 'AI Recipe Platform',
             desc: 'Modern AI chef , scaning , finding your favoriate dish',
             tech: ['Next js','strapi','NeonDB','Clerk']
@@ -33,6 +36,13 @@ function Projects() {
             title: 'Samrudh bhoomi',
             desc: 'Modern enquiry webite for farming with admin and cms',
             tech: ['Next js','Fastify','MongoDB','Node js']
+        },
+        {
+            id:5,
+            image: Namma_trip,
+            title: 'Namma_Trip',
+            desc: 'Modern trip planning , booking tour package with admin',
+            tech: ['React js','Express JS','MongoDB','Node js']
         },
     ]
     return (
