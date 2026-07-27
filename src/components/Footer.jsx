@@ -8,7 +8,7 @@ function Footer() {
                     PORTFOLIO<span className='text-primary'>.</span>
                 </div>
                 <p className='text-slate-600 text-sm md:text-base'>
-                    All rights reserved.
+                    All rights reserved here.
                 </p>
             </div>
 
