@@ -9,14 +9,14 @@ function Education() {
             degree: "Bachlor of Computer Application",
             institution: "Global institute of Management Sciences",
             duration: "2022 - 2025",
-            details: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa animi sed molestias iure voluptatum laboriosam harum, quos, mollitia eveniet commodi, consequatur optio explicabo aut itaque aliquid iste inventore praesentium! Itaque?",
+            details: "Gained a comprehensive foundation in computer science core concepts, software engineering principles, and database management systems. Developed strong logical reasoning and algorithmic problem-solving skills, providing the perfect theoretical backdrop for full-stack web development.",
         },
         {
             id:2,
             degree: "Full Stack web development",
             institution: "Vtricks Technologies",
             duration: "november 2025 - march 2026 ",
-            details: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa animi sed molestias iure voluptatum laboriosam harum, quos, mollitia eveniet commodi, consequatur optio explicabo aut itaque aliquid iste inventore praesentium! Itaque?",
+            details: "Completed an intensive, hands-on program specializing in the MERN ecosystem (MongoDB, Express.js, React, Node.js). Engineered multiple full-stack applications, mastering responsive UI design, RESTful API architecture, and database management.",
         }
     ]
     return (

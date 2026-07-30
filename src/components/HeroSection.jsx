@@ -23,8 +23,7 @@ function HeroSection() {
                             </h1>
                         </div>
                         <p className='text-gray-300 pt-8 text-center lg:text-left mx-auto max-w-xl'>
-                            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Delectus magni possimus cumque exercitationem, quaerat consequuntur dignissimos expedita natus modi fugiat tempore voluptas, explicabo velit earum asperiores molestias, provident aliquid deserunt.
-
+                        "I am a passionate MERN Stack Developer dedicated to building robust, scalable, and user-centric web applications. Combining frontend creativity with backend efficiency, I specialize in turning complex problems into seamless digital experiences using MongoDB, Express.js, React, and Node.js."
                         </p>
                         <div className='flex items-center gap-3 pt-9 flex-col sm:flex-row sm:w-max lg:mx-0'>
                             <button className='px-6 md:px-7 py-3 rounded-full relative group w-full sm-w-max flex justify-center'> 
@@ -43,7 +42,7 @@ function HeroSection() {
                                         <div className='download-loader text-white hidden'>
                                         </div>
                                         <a 
-                                        href='/resume.pdf'
+                                        href='../assets/Shiva DS Resume.pdf'
                                         download="resume.pdf"
                                         className='pl-2 text-primary'
                                         >
