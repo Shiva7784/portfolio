@@ -10,9 +10,10 @@ function AboutSection() {
                         More <span className='text-primary'>About</span> Me
                     </h2>
                     <p className='text-gray-400 text-base lg:text-lg mb-10 leading-relaxed'>
-                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusantium sunt, repudiandae, expedita aspernatur debitis, incidunt suscipit nesciunt adipisci
-                        <br/> <br/>
-                        ab eos unde consectetur maiores exercitationem reiciendis alias in molestias. Itaque, ipsum.
+                    I'm Shiva DS, a Full-Stack MERN Developer with a passion for building modern, scalable, and user-centric web applications. I specialize in React.js, Next.js, Node.js, Express.js, MongoDB, and TypeScript, turning ideas into seamless digital experiences.
+                    <br></br>
+                    <br></br>
+                    Currently working as a Software Development Intern at Vtricks Technologies, I've developed AI-powered platforms, equipment rental systems, and streaming applications while gaining hands-on experience with REST APIs, authentication, payment integrations, and cloud deployment. I'm always eager to learn, tackle new challenges, and create software that delivers real value.
                     </p>
                     <div className='grid grid-cols-3 gap-6 max-w-xl'>
                         <div className='text-center rounded-2xl bg-[#111a3e] p-5 transition-all duration-300 border border-[#1f1641] hover:border-cyan-400'>

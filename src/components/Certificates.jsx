@@ -4,31 +4,22 @@ import React from 'react'
 function Certificates() {
     const certifications = [
         {
-            id:1,
-            title: "Full Stack Web Development",
-            issuer: "Vtricks Technologies",
-            date: "June 2026",
-            link: "#",
-            desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur placeat maiores odit aut inventore quam nostrum debitis magnam, temporibus, non in voluptas dolorum quisquam fugit quidem numquam a sed assumenda!',
+          id: 1,
+          title: "Full-Stack Web Development Course",
+          issuer: "Prinston Smart Engineers, NoviTech & Vtricks Technologies",
+          date: "2025",
+          link: "/certificates/fullstack-certificate.pdf", // Replace with your certificate URL
+          desc: "Successfully completed an intensive Full-Stack Web Development program covering the MERN Stack, including React.js, Next.js, Node.js, Express.js, MongoDB, REST APIs, authentication, responsive web design, and full-stack application development with real-world projects.",
         },
         {
-            id:2,
-            title: "Full Stack Web Development",
-            issuer: "Vtricks Technologies",
-            date: "June 2026",
-            link: "#",
-            desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur placeat maiores odit aut inventore quam nostrum debitis magnam, temporibus, non in voluptas dolorum quisquam fugit quidem numquam a sed assumenda!',
+          id: 2,
+          title: "Foundation Course on IR4.0 Technologies",
+          issuer: "TechSaksham",
+          date: "2025",
+          link:  "/certificates/ir4-foundation.pdf", // Replace with your certificate URL
+          desc: "Completed the Foundation Course on Industry 4.0 Technologies, gaining knowledge of Artificial Intelligence, Internet of Things (IoT), Cloud Computing, Data Analytics, Cybersecurity, and Digital Transformation concepts.",
         },
-        {
-            id:1,
-            title: "Full Stack Web Development",
-            issuer: "Vtricks Technologies",
-            date: "June 2026",
-            link: "#",
-            desc: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur placeat maiores odit aut inventore quam nostrum debitis magnam, temporibus, non in voluptas dolorum quisquam fugit quidem numquam a sed assumenda!',
-        },
-
-    ]
+      ];
         
 
     

@@ -42,7 +42,7 @@ function HeroSection() {
                                         <div className='download-loader text-white hidden'>
                                         </div>
                                         <a 
-                                        href='../assets/Shiva DS Resume.pdf'
+                                        href='/Shiva DS Resume.pdf'
                                         download="resume.pdf"
                                         className='pl-2 text-primary'
                                         >
