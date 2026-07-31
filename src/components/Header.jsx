@@ -14,10 +14,9 @@ function Header() {
 
     const scrollToSection = (href) => {
         setIsMenuOpen(false);
-        document.querySelector(href)?.scrollToSection({
-            behavior: 'smooth'
-        })
-    }
+      
+        document.querySelector(href)?.scrollIntoView();
+      };
     return (
         <header className='relative z-50 px-6 py-7'>
             <div className='max-w-7xl mx-auto flex justify-between items-center'>
@@ -32,7 +31,7 @@ function Header() {
                             <li key={item.name}>
                                 <button
                                 onClick={() => scrollToSection(item.href)}
-                                className='text-gray-300 hover:text-white text-base font-medium transition-colors'
+                                className='text-gray-300 hover:text-white text-base font-medium transition-colors cursor-pointer'
                                 >
                                     {item.name}
                                 </button>
@@ -77,7 +76,7 @@ function Header() {
                         <li key={item.name}>
                             <button
                             onClick={() => scrollToSection(item.href)}
-                            className='text-white text-xl font-semibold hover:text-primary transition-colors'>
+                            className='text-white text-xl font-semibold hover:text-primary transition-colors cursor-pointer'>
                                 {item.name}
                             </button>
                         </li>
