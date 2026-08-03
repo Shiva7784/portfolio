@@ -25,7 +25,7 @@ function Certificates() {
     
     return (
         <section className='text-white py-20 ' id='certificates'>
-            <div className='max-w-7xl mx-auto lg:px-16'>
+            <div className='max-w-7xl px-6 mx-auto lg:px-16'>
                 <div className='mb-16'>
                     <p className='text-primary text-sm uppercase tracking-widest mb-2 font-semibold'>Achievements</p>
                     <h2 className='text-4xl md:text-5xl font-extrabold text-white'>

@@ -15,7 +15,7 @@ function HeroSection() {
             <div className='absolute -top-20 -left-20 h-[400px] w-[400px] rounded-full bg-blue-500/5 blur-3xl'></div>
 
             <div className='w-full px-5 sm:px-8 md:px-12 lg:px-8 max-w-5xl lg:max-w-7xl mx-auto relative'>
-                <div className='grid lg:grid-cols-2 gap-12 xl:gap-16 relative   min-h-[600px] items-center'>
+                <div className='grid lg:grid-cols-2 gap-12 xl:gap-16 relative  min-h-[500px] items-center'>
                     
                     {/* LEFT COLUMN - Content */}
                     <div className="flex flex-col justify-center order-2 lg:order-1">
@@ -28,7 +28,7 @@ function HeroSection() {
                         </div>
 
                         {/* Heading */}
-                        <h1 className="mt-6 text-center lg:text-left text-white font-black leading-tight text-4xl sm:text-5xl md:text-6xl lg:text-7xl">
+                        <h1 className="mt-6 text-center lg:text-left text-white font-black leading-tight text-4xl sm:text-5xl md:text-6xl lg:text-5xl">
                             Hi, I'm{" "}
                             <span className="bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">
                                 Shiva D S
@@ -119,12 +119,12 @@ function HeroSection() {
             </div>
 
             {/* Scroll Indicator */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-2 animate-bounce">
+            {/* <div className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden sm:flex flex-col items-center gap-2 animate-bounce">
                 <span className="text-xs text-gray-500 uppercase tracking-wider">Scroll</span>
                 <div className="w-5 h-8 rounded-full border-2 border-cyan-400/30 flex justify-center">
                     <div className="w-1 h-2 bg-cyan-400 rounded-full mt-2 animate-pulse"></div>
                 </div>
-            </div>
+            </div> */}
         </section>
     );
 }
