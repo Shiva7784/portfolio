@@ -16,6 +16,7 @@ import {
   SiPostman,
   SiClerk,
   SiJsonwebtokens,
+  SiFastify,
 } from "react-icons/si";
 
 import {
@@ -53,6 +54,7 @@ function Experience() {
         { name: "REST APIs", icon: TbApi, color: "#06B6D4" },
         { name: "JWT", icon: SiJsonwebtokens, color: "#D63AFF" },
         { name: "Clerk", icon: SiClerk, color: "#6C47FF" },
+        { name: "Fastify", icon: SiFastify, color: "#000000" }, // Using Node.js icon for Fastify
       ],
     },
     {

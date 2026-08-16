@@ -5,19 +5,35 @@ function Certificates() {
     const certifications = [
         {
           id: 1,
-          title: "Full-Stack Web Development Course",
-          issuer: "Prinston Smart Engineers, NoviTech & Vtricks Technologies",
-          date: "2025",
-          link: "/certificates/fullstack-certificate.pdf", // Replace with your certificate URL
-          desc: "Successfully completed an intensive Full-Stack Web Development program covering the MERN Stack, including React.js, Next.js, Node.js, Express.js, MongoDB, REST APIs, authentication, responsive web design, and full-stack application development with real-world projects.",
+          title: "Full-Stack Web Development",
+          issuer: "Prinston Smart Engineers",
+          date: "March 2025",
+          link: "/certificates/prinston_certificate.pdf",
+          desc: "Completed a comprehensive Full-Stack Web Development program focused on building modern web applications using frontend and backend technologies, with practical project development experience.",
         },
         {
           id: 2,
           title: "Foundation Course on IR4.0 Technologies",
           issuer: "TechSaksham",
           date: "2025",
-          link:  "/certificates/ir4-foundation.pdf", // Replace with your certificate URL
-          desc: "Completed the Foundation Course on Industry 4.0 Technologies, gaining knowledge of Artificial Intelligence, Internet of Things (IoT), Cloud Computing, Data Analytics, Cybersecurity, and Digital Transformation concepts.",
+          link: "/certificates/Shiva D S_Foundation course on IR4.0 Technologies (1).pdf",
+          desc: "Completed foundational training in Industry 4.0 technologies, covering concepts related to Artificial Intelligence, IoT, Cloud Computing, Data Analytics, and emerging digital technologies.",
+        },
+        {
+          id: 3,
+          title: "Full-Stack Development Program",
+          issuer: "NoviTech R&D Pvt. Ltd",
+          date: "September 2025",
+          link: "/certificates/NoviTech_certificate.pdf",
+          desc: "Successfully completed an intensive development program focused on full-stack web application development, gaining practical experience with modern frontend, backend, database, and API technologies.",
+        },
+        {
+          id: 4,
+          title: "Full-Stack Development Internship",
+          issuer: "Vtricks Technologies",
+          date: "May 2026",
+          link: "/certificates/Vtricks_certificate.pdf",
+          desc: "Completed a hands-on full-stack development internship involving real-world application development, frontend and backend integration, database management, REST APIs, and modern web development practices.",
         },
       ];
         

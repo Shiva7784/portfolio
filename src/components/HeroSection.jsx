@@ -54,7 +54,7 @@ function HeroSection() {
 
                             {/* Download Resume Button */}
                             <a
-                                href="/Shiva DS Resume.pdf"
+                                href="/Shiva_DS_Resume.pdf"
                                 download
                                 className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full border border-cyan-400 px-8 py-4 font-semibold text-cyan-400 transition-all duration-300 hover:border-transparent hover:text-white hover:-translate-y-1 hover:shadow-[0_15px_35px_rgba(6,182,212,.25)]"
                             >

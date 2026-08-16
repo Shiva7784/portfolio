@@ -6,7 +6,7 @@ function Education() {
     const educationData = [
         {
             id:1,
-            degree: "Bachlor of Computer Application",
+            degree: "Bachelor of Computer Application",
             institution: "Global institute of Management Sciences",
             duration: "2022 - 2025",
             details: "Gained a comprehensive foundation in computer science core concepts, software engineering principles, and database management systems. Developed strong logical reasoning and algorithmic problem-solving skills, providing the perfect theoretical backdrop for full-stack web development.",
