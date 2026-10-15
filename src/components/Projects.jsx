@@ -7,10 +7,10 @@ import {
     Eye,
     Star
 } from 'lucide-react';
-import proj1 from '../assets/proj1.png';
+import proj_anime from '../assets/proj_anime.png';
 import proj2 from '../assets/proj2.png';
 import proj3 from '../assets/proj3.png';
-import proj4 from '../assets/proj4.png';
+import proj_samrudhbhoomi from '../assets/proj_samrudhbhoomi.png';
 import projAI from '../assets/projAI.png';
 import projFarm from '../assets/projFarm.png';
 import Namma_trip from '../assets/Namma_trip.png';
@@ -22,13 +22,13 @@ function Projects() {
     const projects = [
         {
             id: 1,
-            image: proj1,
+            image: proj_anime,
             title: 'Anime Stream',
             desc: 'Modern movie streaming platform with personalized recommendations and seamless playback experience.',
             tech: ['React', 'Node.js', 'MongoDB', 'Express'],
             category: 'fullstack',
             github: 'https://github.com/Shiva7784/anime',
-            live: 'https://example.com',
+            live: 'https://anime-stream-online.vercel.app',
             featured: true
         },
         {
@@ -55,7 +55,7 @@ function Projects() {
         },
         {
             id: 4,
-            image: proj4,
+            image: proj_samrudhbhoomi,
             title: 'Samrudh Bhoomi',
             desc: 'Comprehensive farming enquiry platform with CMS and admin dashboard for managing agricultural data.',
             tech: ['Next.js', 'Fastify', 'MongoDB', 'Node.js','Typescript','Redux-Toolkit','cloudinary'],
