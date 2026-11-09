@@ -15,6 +15,7 @@ import projAI from '../assets/projAI.png';
 import projFarm from '../assets/projFarm.png';
 import Namma_trip from '../assets/Namma_trip.png';
 import { SiGithub } from 'react-icons/si';
+import project_placeholder from '../assets/project_placeholder.png'
 
 function Projects() {
     const [filter, setFilter] = useState('all');
@@ -75,6 +76,51 @@ function Projects() {
             live: 'https://namma-trip.vercel.app/',
             featured: false
         },
+        {
+            id: 6,
+            image: project_placeholder,
+            title: 'Aquara',
+            desc: 'Aquara is a visually stunning and interactive website that showcases the beauty of aquatic life through captivating animations and smooth scrolling effects.',
+            tech: ['Next js','Typescript','Tailwind CSS','GSAP Animation','Lenis Scroll' ],
+            category: 'frontend',
+            github:'https://github.com/Shiva7784/aquara/',
+            live: 'https://aquara-self.vercel.app/',
+            featured: false
+        },
+        {
+            id: 7,
+            image: project_placeholder,
+            title: 'bloom-flower-shop',
+            desc: 'BLOOM is an editorial, scroll-driven landing page designed to feel like a high-fashion luxury botanical brand. The interaction model is driven by progressive user scrolling:',
+            tech: ['Next js','Typescript','Tailwind CSS','GSAP Animation','Lenis Scroll','Lucide React'],
+            category: 'frontend',
+            github:'https://github.com/Shiva7784/bloom-flower-shop',
+            live: 'https://bloom-flower-shop-nu.vercel.app/',
+            featured: false
+        },
+        {
+            id: 8,
+            image: project_placeholder,
+            title: 'Pyramid - Task Management System',
+            desc: 'A premium full-stack Task Management System designed for the technical assessment task. It includes dynamic theme support, multiple accent color states, guest authentication with automatic database seeding, Kanban & list boards, subtasks management, and comments tracking.',
+            tech: ['Next js','Typescript','Tailwind CSS','Lucide React','MongoDB'],
+            category: 'fullstack',
+            github:'https://github.com/Shiva7784/pyramid-task-manager/',
+            live: 'https://pyramid-task-manager-yxgt.vercel.app/',
+            featured: false
+        },
+        {
+            id: 9,
+            image: project_placeholder,
+            title: 'lead-management-system',
+            desc: 'A premium full-stack lead Management System designed for the managing the leads. It includes capturing the leads from google adds, facebook and interacting with the leads through whatsapp, calls , emails and booking a demo after that registering for the course.',
+            tech: ['React js','Tailwind CSS','Express js','postgresql'],
+            category: 'fullstack',
+            github:'https://github.com/Shiva7784/lead-management-system',
+            live: 'https://lead-management-system-3lwd.vercel.app/',
+            featured: false
+        },
+
     ];
 
     const categories = [
